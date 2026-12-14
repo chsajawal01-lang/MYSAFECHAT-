@@ -1,24 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#008069"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><title>MY SAFE CHAT</title>
 <link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
 <script>
-(function(){
-  const c=document.createElement('canvas');c.width=512;c.height=512;const x=c.getContext('2d');
-  const bg=x.createLinearGradient(0,0,512,512);bg.addColorStop(0,'#065f46');bg.addColorStop(1,'#022c22');
-  x.fillStyle=bg;x.fillRect(0,0,512,512);
-  const gd=x.createLinearGradient(120,100,390,410);gd.addColorStop(0,'#fde047');gd.addColorStop(.5,'#eab308');gd.addColorStop(1,'#a16207');
-  x.beginPath();x.moveTo(256,112);x.lineTo(378,162);x.lineTo(378,258);x.quadraticCurveTo(378,348,256,402);x.quadraticCurveTo(134,348,134,258);x.lineTo(134,162);x.closePath();
-  x.fillStyle='#047857';x.fill();x.lineWidth=14;x.strokeStyle=gd;x.stroke();
-  x.beginPath();x.arc(256,256,72,0,Math.PI*2);x.fillStyle='#ffffff';x.fill();
-  x.beginPath();x.moveTo(202,306);x.lineTo(186,338);x.lineTo(226,322);x.closePath();x.fillStyle='#ffffff';x.fill();
-  x.strokeStyle=gd;x.lineWidth=13;x.beginPath();x.arc(256,236,20,Math.PI,0);x.stroke();
-  x.fillStyle=gd;x.beginPath();x.roundRect(225,236,62,52,11);x.fill();
-  x.fillStyle='#022c22';x.beginPath();x.arc(256,258,6,0,Math.PI*2);x.fill();x.fillRect(253,258,6,14);
-  window.appPng=c.toDataURL('image/png');
-  const ic=document.createElement('link');ic.rel='icon';ic.href=window.appPng;document.head.appendChild(ic);
-  const ap=document.createElement('link');ap.rel='apple-touch-icon';ap.href=window.appPng;document.head.appendChild(ap);
-  if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(()=>{});}
-})();
+if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(()=>{});}
 </script>
 <style>
 :root{--bg:#fff;--sf:#f0f2f5;--tx:#111b21;--sb:#667781;--pr:#008069;--gr:linear-gradient(135deg,#008069,#00a884);--ac:#d8fdd2;--at:#005c4b;--me:#d9fdd3;--ot:#fff;--bd:#e9edef;--wp:#efeae2}
@@ -64,7 +50,7 @@ body>a[href*="netlify"],div[style*="z-index: 2147483647"]{display:none!important
 .dlg input{width:100%;padding:12px 14px;margin:12px 0;border-radius:12px;border:1.5px solid var(--pr);background:var(--sf);color:var(--tx);font-size:15px;outline:none;text-align:center}
 .mft{display:flex;align-items:center;justify-content:flex-end;gap:5px;font-size:10.5px;opacity:.75;margin-top:3px}.tk{font-weight:800;letter-spacing:-2.5px;font-size:12px;margin-left:2px;color:#667781}body.dk .tk{color:#aebac1}.tk.bl{color:#0284c7!important}body.dk .tk.bl{color:#38bdf8!important}
 </style></head><body><div class="app">
-<div class="top" id="tb-m"><b onclick="dlIc()">MY SAFE CHAT</b><div class="ic-row"><label class="ib" style="cursor:pointer" title="Status Photo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><input type="file" accept="image/*" hidden onchange="as(event)"></label><button class="ib" onclick="sh()" title="Share"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></button><button class="ib" onclick="document.getElementById('mnu').classList.toggle('hd')">⋮</button></div></div>
+<div class="top" id="tb-m"><b>MY SAFE CHAT</b><div class="ic-row"><label class="ib" style="cursor:pointer" title="Status Photo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><input type="file" accept="image/*" hidden onchange="as(event)"></label><button class="ib" onclick="sh()" title="Share"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></button><button class="ib" onclick="document.getElementById('mnu').classList.toggle('hd')">⋮</button></div></div>
 <div class="mnu hd" id="mnu"><div onclick="tdk();document.getElementById('mnu').classList.add('hd')"><span>Dark Mode</span><span>☽</span></div><div style="flex-direction:column;align-items:flex-start;gap:6px"><span>Theme Design:</span><div class="dots"><span class="dot" style="background:linear-gradient(135deg,#008069,#25d366)" onclick="tc(0)"></span><span class="dot" style="background:linear-gradient(135deg,#1d4ed8,#38bdf8)" onclick="tc(1)"></span><span class="dot" style="background:linear-gradient(135deg,#7e22ce,#e879f9)" onclick="tc(2)"></span><span class="dot" style="background:linear-gradient(135deg,#be185d,#fb7185)" onclick="tc(3)"></span><span class="dot" style="background:linear-gradient(135deg,#c2410c,#fbbf24)" onclick="tc(4)"></span><span class="dot" style="background:linear-gradient(135deg,#0f172a,#334155)" onclick="tc(5)"></span></div></div><div onclick="go('s');document.getElementById('mnu').classList.add('hd')"><span>Privacy &amp; Settings</span><span>⚙</span></div><div onclick="go('p');document.getElementById('mnu').classList.add('hd')"><span>Profile</span><span>☺</span></div><div onclick="sh();document.getElementById('mnu').classList.add('hd')"><span>Share App</span><span>↗</span></div></div>
 <div class="auth-wrap hd" id="v-a"><div class="cd"><h2 style="text-align:center;color:var(--pr);margin-bottom:4px">MY SAFE CHAT</h2><p style="text-align:center;font-size:13px;color:var(--sb);margin-bottom:14px">Fast &amp; Secure Messaging</p><input id="nm" placeholder="Your Name"><input id="em" type="email" placeholder="Email Address"><input id="pw" type="password" placeholder="Password (6+ chars)"><button class="btn" onclick="lgn()">Login</button><button class="btn" style="background:#3b4a54" onclick="sgn()">Sign Up</button><p id="er" style="color:#dc2626;font-size:12px;text-align:center;margin-top:8px"></p></div></div>
 <div id="v-h" style="flex:1;display:flex;flex-direction:column;overflow:hidden"><div class="srch"><input id="sq" placeholder="Search..." oninput="du()"></div><div class="chips"><button class="chp act" id="f-all" onclick="sf('all')">All</button><button class="chp" id="f-fav" onclick="sf('fav')">Favorites</button><button class="chp" id="f-grp" onclick="sf('grp')">Groups</button><button class="chp" onclick="go('s')">Settings</button></div><div class="list" id="ul"></div><button class="fab hd" id="fab" onclick="ngp()">+</button></div>
@@ -76,13 +62,12 @@ body>a[href*="netlify"],div[style*="z-index: 2147483647"]{display:none!important
 </div><div class="md hd" id="sm" onclick="this.classList.add('hd')"><img id="smi" style="max-width:95%;max-height:70vh;border-radius:10px;margin-bottom:10px"><p id="smt" style="font-size:16px"></p><small>(Tap to close)</small></div>
 <div class="md hd" id="pm"><div class="dlg"><h3 id="pmt" style="color:var(--pr);margin-bottom:4px"></h3><p id="pms" style="font-size:13px;color:var(--sb);margin-bottom:8px"></p><input id="pmi"><div style="display:flex;gap:10px"><button class="btn" id="pmc" style="background:#475569;margin-top:0" onclick="cdg(null)">Cancel</button><button class="btn" style="margin-top:0" onclick="cdg(document.getElementById('pmi').value)">OK</button></div></div></div>
 <script>
-window.dlIc=()=>{const a=document.createElement('a');a.href=window.appPng;a.download='icon.png';a.click()};
 const g="https:"+"//www.gstatic."+"com/firebasejs/10.12.2/firebase-";
 Array.of("app","auth","firestore").forEach(n=>document.write('<scr'+'ipt src="'+g+n+'-compat.js"></scr'+'ipt>'));
 </script>
 <script>
 firebase.initializeApp({apiKey:"AIzaSyCAE9nDLXuueCDbH2sRTTkLQ4tLTcWKKpg",authDomain:"mysafechat-e0451"+".firebaseapp.com",projectId:"mysafechat-e0451",storageBucket:"mysafechat-e0451.firebasestorage.app",messagingSenderId:"1041955845538",appId:"1:1041955845538:web:5b2bc86b1335b8b39c6efb"});
-const auth=firebase.auth(),db=firebase.firestore(),dp="data:image/svg+xml;utf8,<svg xmlns='http:"+"https://w3.org' width='90' height='90'><rect width='90' height='90' fill='%23008069'/><text x='45' y='56' font-size='35' text-anchor='middle' fill='white'>U</text></svg>";
+const auth=firebase.auth(),db=firebase.firestore(),dp="/icon.png";
 let me=null,md=JSON.parse(localStorage.getItem('md')||'{}'),us=JSON.parse(localStorage.getItem('us')||'[]'),gps=JSON.parse(localStorage.getItem('gps')||'[]'),pr=null,un=null,fl='all',wi=0,dr=null,bk=JSON.parse(localStorage.getItem('bk')||'[]'),fa=JSON.parse(localStorage.getItem('fa')||'[]');window.sc=false;
 window.dg=(t,s,p,d,c,a)=>{return new Promise(r=>{dr=r;document.getElementById('pmt').innerText=t;document.getElementById('pms').innerText=s||'';const i=document.getElementById('pmi');i.classList.toggle('hd',!!a);i.placeholder=p||'';i.value=d||'';document.getElementById('pmc').classList.toggle('hd',!!c||!!a);document.getElementById('pm').classList.remove('hd');if(!a)setTimeout(()=>i.focus(),50)})};
 window.nt=(t,s)=>dg(t,s,'','',1,1);
