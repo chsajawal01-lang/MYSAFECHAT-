@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.mysafechat_nine.twa",
+        "sha256_cert_fingerprints": ["A7:B0:6F:83:F1:6D:D7:49:53:AB:FD:CC:8A:57:A6:F6:7E:FF:25:04:49:2C:FE:31:B9:67:9A:0E:FD:2B:4B:50"]
+      }
+    }]
